@@ -1,2 +1,2 @@
 # HireFlow_AI
-ATS Resume scanning ai application
+Gen AI based ATS
